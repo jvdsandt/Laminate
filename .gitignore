@@ -18,3 +18,4 @@ buildNumber.properties
 
 # IntelliJ IDEA
 .idea/
+/laminate-jdbc/users.parquet
